@@ -11,10 +11,10 @@
 export type RailName =
   | "mtn_momo"
   | "zain_mgurush"
-  | "digitel_money"
   | "ecobank"
   | "stanbic"
-  | "equity";
+  | "equity"
+  | "afriland";
 
 export type Currency = "SSP" | "USD";
 

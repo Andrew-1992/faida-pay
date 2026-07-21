@@ -13,7 +13,7 @@ router.post("/webhooks/whatsapp", handleIncomingMessage);
 // --- Rail callbacks ---
 router.post("/webhooks/rails/mtn-momo", handleRailWebhook("mtn_momo"));
 router.post("/webhooks/rails/zain-mgurush", handleRailWebhook("zain_mgurush"));
-router.post("/webhooks/rails/digitel-money", handleRailWebhook("digitel_money"));
 router.post("/webhooks/rails/ecobank", handleRailWebhook("ecobank"));
 router.post("/webhooks/rails/stanbic", handleRailWebhook("stanbic"));
 router.post("/webhooks/rails/equity", handleRailWebhook("equity"));
+router.post("/webhooks/rails/afriland", handleRailWebhook("afriland"));

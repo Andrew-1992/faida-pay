@@ -42,12 +42,10 @@ export const config = {
       apiKey: process.env.ZAIN_MGURUSH_API_KEY ?? "",
       callbackUrl: process.env.ZAIN_MGURUSH_CALLBACK_URL ?? "",
     },
-    digitelMoney: {
-      // Disabled by default: product maturity in South Sudan is unconfirmed.
-      // See docs/rails-status.md before enabling.
-      enabled: bool("DIGITEL_MONEY_ENABLED", false),
-      baseUrl: process.env.DIGITEL_MONEY_BASE_URL ?? "",
-      apiKey: process.env.DIGITEL_MONEY_API_KEY ?? "",
+    afriland: {
+      enabled: bool("AFRILAND_ENABLED", false),
+      baseUrl: process.env.AFRILAND_BASE_URL ?? "",
+      apiKey: process.env.AFRILAND_API_KEY ?? "",
     },
     ecobank: {
       enabled: bool("ECOBANK_ENABLED", false),

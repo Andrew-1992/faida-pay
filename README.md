@@ -29,10 +29,10 @@ faida-pay/
 │   │   ├── rail.interface.ts     # Contract every rail implements
 │   │   ├── mtn-momo/             # confirmed working
 │   │   ├── zain-mgurush/         # stub
-│   │   ├── digitel/              # stub
 │   │   ├── ecobank/              # stub
 │   │   ├── stanbic/              # stub
-│   │   └── equity/               # stub
+│   │   ├── equity/               # stub
+│   │   └── afriland/             # stub
 │   ├── webhooks/                 # Inbound rail callback handling
 │   └── db/models/                # Data model placeholders (schema, no ORM yet)
 ├── tests/
